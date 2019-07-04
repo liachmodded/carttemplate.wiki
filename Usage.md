@@ -11,7 +11,9 @@ You can consider adding more dependencies, such as [uncommenting the fabric api 
 
 Don't forget to update your [readme](https://github.com/liachmodded/carttemplate/blob/master/README.md) as well!
 
-# Environmental variables
+# Environmental variables in Travis CI
+You need to add these environmental variables to the Travis CI settings of your repository.
+![Settings page](https://user-images.githubusercontent.com/7806504/60658030-f2ecfd00-9e84-11e9-8a3f-41bd87297351.png)
 ## `GITHUB_OAUTH_TOKEN`
 The GitHub OAuth token, required for publishing to GitHub releases and deploying Javadocs to GitHub pages. You need to use an OAuth token (or [create a new one](https://github.com/settings/tokens/new)) with these permissions:
 
