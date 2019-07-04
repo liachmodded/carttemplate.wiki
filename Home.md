@@ -1,1 +1,1 @@
-Welcome to the carttemplate wiki!
+Look at [[Usage]] for more help.
