@@ -11,6 +11,13 @@ You can consider adding more dependencies, such as [uncommenting the fabric api 
 
 Don't forget to update your [readme](https://github.com/liachmodded/carttemplate/blob/master/README.md) as well!
 
+# Structure
+There are three source sets in this project: main, code, and data.
+
+Put your mod code in code source set, data generator in data source set, and your resources in main source set.
+
+Make sure you change the data generator reference in gradle.properties when you move your data generator class!
+
 # Environmental variables in Travis CI
 You need to add these environmental variables to the Travis CI settings of your repository.
 ![Settings page](https://user-images.githubusercontent.com/7806504/60658030-f2ecfd00-9e84-11e9-8a3f-41bd87297351.png)
